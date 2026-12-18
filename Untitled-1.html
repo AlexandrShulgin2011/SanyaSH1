@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanyaSH1 — сайт о первых программ и сборках Windows</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Untitled-1.css">
+    <link rel="shortcut icon" href="images/logotip.svg" type="image/x-icon">
+    <link rel="stylesheet" href="Untitled-1.php">
+</head>
+<body>
+
+    <!-- Фоновое свечение -->
+    <div class="glow glow--1"></div>
+    <div class="glow glow--2"></div>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <span class="logo__icon"></span>
+                <span>SanyaSH1</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#features">Возможности</a>
+                <a href="#showcase">Проекты</a>
+                <a href="#steps">Сборки Windows</a>
+                <a href="#publish">Опубликовать свою сборку от Windows и программу</a>
+            </nav>
+            <a href="#publish" class="btn btn--small nav-cta">Начать</a>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Герой -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__badge">
+                <span class="pulse"></span> SanyaSH1 сборки Windows и первые программы
+            </div>
+            <h1 class="hero__title">
+                Приветствую я вас <span class="gradient-text">на своём сайте</span><br>
+                желаю удачи
+            </h1>
+            <p class="hero__subtitle">
+                Публикуй свои сборки и программы, тестируем программы и сборки, скачивай мои программы и сборки, не забывай про подписку на платформы ВКонтакте, Telegram, MAX-канал, все ссылки в конце сайта
+            </p>
+            <div class="hero__actions">
+                <a href="#publish" class="btn btn--primary">Опубликовать свою сборку</a>
+                <a href="#showcase" class="btn btn--ghost">Сайты блогера</a>
+            </div>
+
+            <!-- Код-окно -->
+            <div class="code-window">
+                <div class="code-window__bar">
+                    <span class="dot dot--red"></span>
+                    <span class="dot dot--yellow"></span>
+                    <span class="dot dot--green"></span>
+                    <span class="code-window__name">hello.py</span>
+                </div>
+                <pre class="code-window__body"><code><span class="c-key">def</span> <span class="c-fn">main</span>():
+    <span class="c-fn">print</span>(<span class="c-str">"Привет, мир! Это моя первая программа 🚀"</span>)
+
+<span class="c-key">if</span> __name__ == <span class="c-str">"__main__"</span>:
+    <span class="c-fn">main</span>()</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Возможности -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">о себе</span>
+                <h2>Всем привет, давайте знакомиться</h2>
+                <p>меня зовут Саня, и мне 15, занимаюсь разработками программ и сайтов, также планирую делать сборки</p>
+            </div>
+
+            <div class="features">
+                <article class="feature">
+                    <div class="feature__icon">🚀</div>
+                    <h3><a href="https://t.me/sanyash15" target="_blank" rel="noopener noreferrer" class="tg-button">
+    Мой Telegram-Канал
+</a>
+
+                    </h3>
+                    <p>Переходи! там много всего нового</p>
+                </article>
+                <article class="feature">
+                    <div class="feature__icon">🎨</div>
+                    <h3><a href="https://vk.ru/club234882881" target="_blank" rel="noopener noreferrer" class="vk-button">
+    Мы ВКонтакте
+</a>
+</h3>
+                    <p>ВКантакте мы постоянно проводим стримы</p>
+                </article>
+                <article class="feature">
+                    <div class="feature__icon">💬</div>
+                    <h3><a href="https://max.ru/join/BILCtL-m5M8Ex8wFbQwCgRbhJ5sbFVtYGaJXqortIVs" class="max-btn" target="_blank" rel="noopener noreferrer">
+  Канал в MAX
+</a>
+</h3>
+                    <p>В этом канале публикуем такие-же посты, что были в тг, но в макс</p>
+                </article>
+                <article class="feature">
+                    <div class="feature__icon">📈</div>
+                    <h3>Чтобы попасть в нашу команду, надо подать заявление:</h3>
+                    <p>Анкета будет в каналах</p>
+                </article>
+                <article class="feature">
+                    <div class="feature__icon">🔒</div>
+                    <h3>Приватность по умолчанию</h3>
+                    <p>Создание программ делаем сначало с открытым кодом, потом будем с закрытым кодом</p>
+                </article>
+                <article class="feature">
+                    <div class="feature__icon">🏆</div>
+                    <h3>Достижения</h3>
+                    <p>Я буду приветствовать ваши программы и сборки на стриме и оценивать</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Витрина проектов -->
+    <section id="showcase" class="section section--alt">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Витрина</span>
+                <h2>Проекты, которыми гордятся авторы</h2>
+                <p>Реальные примеры первых программ — от калькулятора до мини-игры.</p>
+            </div>
+
+            <div class="showcase">
+                <article class="project">
+                    <div class="project__top">
+                        <span class="project__lang project__lang--py">Python</span>
+                        <span class="project__stars">★ 128</span>
+                    </div>
+                    <h3>Калькулятор на Tkinter</h3>
+                    <p>Простой GUI-калькулятор с историей вычислений. Первый опыт работы с интерфейсами.</p>
+                    <div class="project__tags">
+                        <span>#gui</span><span>#tkinter</span><span>#новичок</span>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project__top">
+                        <span class="project__lang project__lang--js">JavaScript</span>
+                        <span class="project__stars">★ 94</span>
+                    </div>
+                    <h3>Игра «Змейка»</h3>
+                    <p>Классическая змейка на Canvas. Управление стрелками, подсчёт очков, уровни сложности.</p>
+                    <div class="project__tags">
+                        <span>#canvas</span><span>#игра</span><span>#js</span>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project__top">
+                        <span class="project__lang project__lang--cs">C#</span>
+                        <span class="project__stars">★ 71</span>
+                    </div>
+                    <h3>To-Do консоль</h3>
+                    <p>Менеджер задач в консоли с сохранением в JSON. Отличный старт в C#.</p>
+                    <div class="project__tags">
+                        <span>#консоль</span><span>#json</span><span>#csharp</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как начать -->
+    <section id="steps" class="section">
+        <div class="container">
+            <div class="section__head">
+                <span class="eyebrow">Всего 3 шага</span>
+                <h2>Как опубликовать первую программу</h2>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step__num">01</div>
+                    <h3>Загрузи проект</h3>
+                    <p>Перетащи архив или вставь ссылку на GitHub-репозиторий.</p>
+                </div>
+                <div class="step">
+                    <div class="step__num">02</div>
+                    <h3>Оформи карточку</h3>
+                    <p>Добавь название, описание, скриншоты и стек технологий.</p>
+                </div>
+                <div class="step">
+                    <div class="step__num">03</div>
+                    <h3>Делись с миром</h3>
+                    <p>Опубликуй и получи ссылку, которой можно делиться с друзьями и в резюме.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма публикации -->
+    <section id="publish" class="section section--alt">
+        <div class="container">
+            <div class="publish">
+                <div class="publish__info">
+                    <span class="eyebrow">Публикация</span>
+                    <h2>Готов показать свой первый проект?</h2>
+                    <p>Заполни форму — и он появится в общей витрине. Это бесплатно и займёт меньше минуты.</p>
+                    <ul class="publish__list">
+                        <li>✅ Бесплатно и без ограничений</li>
+                        <li>✅ Поддержка Python, JS, C#, C++, Java</li>
+                        <li>✅ Автоматическая генерация страницы проекта</li>
+                    </ul>
+                </div>
+
+                <form id="publishForm" class="form">
+                    <div class="form__row">
+                        <label for="name">Название проекта</label>
+                        <input type="text" id="name" name="name" placeholder="Например, Калькулятор на Tkinter" required>
+                    </div>
+                    <div class="form__row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form__row">
+                        <label for="lang">Язык программирования</label>
+                        <select id="lang" name="lang" required>
+                            <option value="">Выберите язык</option>
+                            <option>Python</option>
+                            <option>JavaScript</option>
+                            <option>C#</option>
+                            <option>C++</option>
+                            <option>Java</option>
+                        </select>
+                    </div>
+                    <div class="form__row">
+                        <label for="desc">Описание</label>
+                        <textarea id="desc" name="desc" rows="4" placeholder="Что делает программа и чему ты научился?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">Опубликовать проект</button>
+                    <p id="formMessage" class="form__message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="logo"><span class="logo__icon">&lt;/&gt;</span> FirstCode</a>
+                <p>Помогаем начинающим разработчикам делиться первыми программами.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Разделы</h4>
+                <a href="#features">О себе</a>
+                <a href="#showcase">Проекты</a>
+                <a href="#steps">Как начать</a>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <p>© 2026 SanyaSH1 - Быстро сделано, плохо, сделано долго, принимаю 🚀</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
